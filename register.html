@@ -3,15 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css"/>
     <title>PageTurn</title>
 </head>
   <body class="body">
     <nav id="nav">
-        
+      <img src="logo.png" alt="Logo" id="logo"/>
+      <a href="index.html" id="home">Home</a>
+      <a href="books.html" id="books">Books</a>
+      <a href="contact.html" id="contact">Contact</a>    
     </nav>
 
     <main class="main">
-        <class="form">
+        <form class="form">
+            <img src="person.png" alt="Logo" id="logo"/>
+            <br/>
             <input type="text" placeholder="FirstName" id="firstName"/>
             <br/>
             <input type="text" placeholder="LastName" id="lastName"/>
@@ -54,7 +60,7 @@
               name="newsletter"
               class="checkbox"
               id="newsletter"
-            /><br/>
+            />
             <label for="newsletter">I want to receive the newsletter</label>
             <br/>
             <button type="submit" id="register">Register</button>

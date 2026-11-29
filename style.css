@@ -1,0 +1,106 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(Bck.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+#nav{
+    display: block;
+    background-color:  rgb(206, 188, 170);
+    padding: 5px 0;
+}
+
+#nav a{
+    color: rgb(110, 89, 70);
+    padding-left: 0;
+    margin-left: 10px;
+    margin-right: 35px;
+    text-decoration: none;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+#nav img{
+    display: block;
+    padding-left: 0;
+    margin-left: 10px;
+    margin-right: 35px;
+}
+
+.main{
+    border-color:  rgb(206, 188, 170);
+    display: block;
+    text-align: center;
+    margin: 40px auto;
+}
+
+.form{
+    width: 440px;
+    min-height: 655px;
+    margin: 0 auto;
+    padding: 20px 0 15px;
+    background-color:  rgb(206, 188, 170);
+    border-color: rgb(110, 89, 70);
+    border: 2px solid rgb(110, 89, 70);
+}
+
+#logo{
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 15px;
+    margin-top: 5px;
+    border-radius: 50px;
+}
+
+.form input[type= "text"],
+.form input[type= "email"],
+.form input[type= "password"]{
+    display: block;
+    width: 280px;
+    height: 35px;
+    margin: auto;
+    padding: 5px;
+    border: 1px solid  rgb(181, 173, 165);
+    border-radius: 5px;
+}
+
+.form label{
+    display: inline;
+    margin: 10px;
+    font-size: 13px;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 5px auto;
+}
+
+input{
+    margin-bottom: 15px;
+}
+
+select{
+    width: 70%;
+    height: 30px;
+    padding: 5px;
+    border: 1px solid rgb(181, 173, 165);
+   
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+button{
+    width: 70%;
+    height: 40px;
+    padding: 5px;
+    margin: 20px;
+    border: 1px solid rgb(110, 89, 70);
+    background-color: rgb(110, 89, 70);
+}
+
+#register{
+    color:rgb(247, 237, 221);
+    font-size: 15px;
+}
