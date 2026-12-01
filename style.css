@@ -8,6 +8,82 @@ body{
     background-position: center;
 }
 
+
+.home-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 30px;
+}
+
+.welcome-section {
+    text-align: center;
+    max-width: 650px;
+    padding: 40px;
+    background-color: rgb(206, 188, 170);
+    border: 2px solid rgb(110, 89, 70);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-section h1 {
+    color: rgb(65, 45, 32);
+    font-size: 45px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 20px;
+}
+
+.welcome-section h2 {
+    color: rgb(110, 89, 70);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    color: rgb(65, 45, 32);
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.home-button {
+    display: inline-block;
+    width: 150px;
+    padding: 12px;
+    background-color: rgb(110, 89, 70);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.home-button:hover {
+    background-color: rgb(65, 45, 32);
+}
+
+.welcome-section .register-text {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.register-text a {
+    color: rgb(65, 45, 32);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.register-text a:hover {
+    text-decoration: underline;
+}
+
+.home-footer {
+    text-align: center;
+    padding: 15px;
+    color: rgb(65, 45, 32);
+}
+
+
 #nav{
     display: flex;
     align-items: center;
@@ -60,6 +136,17 @@ body{
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
 }
 
+
+.welcome {
+    color: #80634f;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.6;
+    margin: 15px 0 25px;
+    font-style: italic;
+}
+
+
 #logo{
     width: 55px;
     height: 55px;
@@ -91,6 +178,8 @@ body{
     margin-left: 20px; 
     margin-right: 5px; 
 }
+
+
 .form label[for="male"],
 .form label[for="female"]{
     display: inline;
@@ -113,16 +202,6 @@ input{
     margin-bottom: 15px;
 }
 
-select{
-    width: 100%;
-    height: 43px;
-    padding: 5px;
-    border: 1px solid rgb(181, 173, 165);
-    border-radius: 7px;
-    background-color:  rgb(255, 253, 250);
-    font-size: 15px;
-    margin-bottom: 15px;
-}
 
 button{
     width: 70%;
