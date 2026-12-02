@@ -95,10 +95,13 @@ body{
 
 #nav a{
     color: rgb(110, 89, 70);
-    margin: 0;
-    padding: 0;
-    text-decoration: none;
-    font-size: 25px;
+    float: right;
+    display: flex;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none; /* se tani del me vij ner*/
+    font-size: 17px;
+    font-weight: bold;
     font-family: 'Courier New', Courier, monospace;
 }
 
@@ -216,4 +219,43 @@ button{
 #register{
     color:rgb(247, 237, 221);
     font-size: 15px;
+}
+
+.contact label {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: x-large;
+    color: rgb(65, 45, 32);
+    text-decoration: none; 
+    background-color: #ecc6a8;
+}
+
+.contact input {
+    padding: 12px 24px;
+    border-radius: 25px;
+}
+
+.contact textarea {
+    padding: 12px 24px;
+    border-radius: 25px;
+}
+
+.contact {
+    background-position: center;
+    background-size: cover;
+    color: rgb(65, 45, 32);
+    text-align: center;
+    padding: 10px;
+    opacity: 0.8;
+}
+
+.contact button {
+    background-color: rgb(65, 45, 32);
+    color: #fff;
+    padding: 12px ;
+    margin: 10px;
+    text-decoration: none; 
+    border-radius: 25px;
+    font-weight: bold;
+    width: auto;
+    display: inline-block;
 }
