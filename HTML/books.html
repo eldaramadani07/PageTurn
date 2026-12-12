@@ -4,15 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PageTurn - Books</title>
-    <link rel="stylesheet" href="style.css"/>
+    <link rel="stylesheet" href="../CSS/nav.css">
+    <link rel="stylesheet" href="../CSS/books.css"/>
 </head>
+
 <body class="book-b">
     <header class="header">
         <nav id="nav">
-            <img src="images/logo.png" alt="PageTurn Logo" id="logo"/>
+            <img src="../images/logo.png" alt="PageTurn Logo" id="logo"/>
             <h3>PageTurn</h3>
 
-            <a href="index.html" id="home">Home</a>
+            <a href="../index.html" id="home">Home</a>
             <a href="books.html" id="books">My Books</a>
             <a href="reading.html" id="reading">My Reading List</a>
             <a href="contact.html" id="contact">Contact</a>
@@ -30,7 +32,7 @@
 
         <section class="book-container">
             <div class="book1">
-                <img src="images/book1.jpg" alt="Book1">
+                <img src="../images/book1.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>CLASSIC</p>
@@ -40,7 +42,7 @@
             </div>
 
             <div class="book1">
-                <img src="images/book2.jpg" alt="Book1">
+                <img src="../images/book2.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>ROMANCE</p>
@@ -50,7 +52,7 @@
             </div>
 
             <div class="book1">
-                <img src="images/book3.jpg" alt="Book1">
+                <img src="../images/book3.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>FICTION</p>
@@ -60,7 +62,7 @@
             </div>
 
             <div class="book1">
-                <img src="images/book4.jpg" alt="Book1">
+                <img src="../images/book4.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>FANTASY</p>
@@ -70,7 +72,7 @@
             </div>
 
             <div class="book1">
-                <img src="images/book5.jpg" alt="Book1">
+                <img src="../images/book5.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>CLASSIC</p>
@@ -80,7 +82,7 @@
             </div>
 
             <div class="book1">
-                <img src="images/book6.jpg" alt="Book1">
+                <img src="../images/book6.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>FICTION</p>
@@ -90,7 +92,7 @@
             </div>
 
              <div class="book1">
-                <img src="images/book7.jpg" alt="Book1">
+                <img src="../images/book7.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>FANTASY</p>
@@ -100,23 +102,31 @@
             </div>
 
             <div class="book1">
-                <img src="images/book8.jpg" alt="Book1">
+                <img src="../images/book8.jpg" alt="Book1">
 
                 <div class="txt">
                     <p>ROMANCE</p>
                     <h3>Jane Eyre</h3>
                     <p>Charlotte Bronte</p>
                 </div>
-            </div>
-
-            
-
-
-
-
-            
+            </div>          
         </section>
+
+         <section id="kontenti" class="recommended-slider">
+            <h2>- Recommended Books -</h2>
+
+            <div class="slider-frame">
+               <img name="mySlide" id="slideshow" alt="Slideshow"/>
+               <button onclick="ndrroImg()">></button>
+            </div>
+        </section>
+
     </main>
+    <script src="../JS/slideShow.js"></script>
+
+    <footer class="home-footer">
+        <p>&copy; PageTurn. All rights reserved.</p>
+    </footer>
     
 </body>
 </html>

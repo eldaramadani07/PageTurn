@@ -1,0 +1,84 @@
+.contact-body {
+   background-color: rgb(247, 237, 221);
+}
+
+.contact-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 75vh;
+    padding: 30px;
+}
+
+.contact {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: 950px;
+    width: 100%;
+    padding: 45px;
+    background-color: rgb(206, 188, 170);
+    border: 2px solid rgb(110, 89, 70);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+}
+
+.contact-text {
+    width: 40%;
+}
+
+.contact-text h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 38px;
+    color: rgb(65, 45, 32);
+}
+
+.contact-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: rgb(65, 45, 32);
+}
+
+.contact form {
+    width: 60%;
+}
+
+.contact label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    font-family: 'Lucida Sans', sans-serif;
+    color: rgb(65, 45, 32);
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    border: 1px solid rgb(181, 173, 165);
+    border-radius: 7px;
+    background-color: rgb(255, 253, 250);
+    font-family: Arial, sans-serif;
+}
+
+.contact button {
+    background-color: rgb(65, 45, 32);
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact button:hover {
+    background-color: rgb(110, 89, 70);
+}
+
+.home-footer {
+    text-align: center;
+    padding: 15px;
+    color: rgb(65, 45, 32);
+}

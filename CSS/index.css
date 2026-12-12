@@ -1,0 +1,71 @@
+
+.home-b{
+    background-image: url(../images/Bck.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.home-main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    min-height: 75vh;
+    padding: 30px 50px;
+}
+
+.welcome-section {
+    text-align: center;
+    max-width: 650px;
+    padding: 60px;
+    background-color: rgb(206, 188, 170);
+    border: 2px solid rgb(110, 89, 70);
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.welcome-section h1 {
+    color: rgb(65, 45, 32);
+    font-size: 45px;
+    font-family: 'Courier New', Courier, monospace;
+    margin-bottom: 40px;
+}
+
+.welcome-section h2 {
+    color: rgb(110, 89, 70);
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.welcome-section p {
+    color: rgb(65, 45, 32);
+    font-size: 17px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.home-button {
+    display: inline-block;
+    width: 150px;
+    padding: 12px;
+    background-color: rgb(110, 89, 70);
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 18px;
+}
+
+.home-button:hover {
+    background-color: rgb(65, 45, 32);
+}
+
+.welcome-section .register-text {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.home-footer {
+    text-align: center;
+    padding: 2px;
+    color: rgb(65, 45, 32);
+}
