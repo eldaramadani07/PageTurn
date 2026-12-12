@@ -1,53 +1,117 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageTurn - My Reading List</title>
     <link rel="stylesheet" href="style.css"/>
-    <title>My reading list</title>
 </head>
-<body class="reading-b">
-  <nav id="nav">
+<body>
 
-       <img src="images/logo.png" alt="Logo" id="logo"/>
-       <h3>PageTurn</h3>
+    <header class="header">
+        <nav id="nav">
+            <img src="images/logo.png" alt="PageTurn Logo" id="logo"/>
+            <h3>PageTurn</h3>
 
             <a href="index.html" id="home">Home</a>
             <a href="books.html" id="books">My Books</a>
             <a href="reading.html" id="reading">My Reading List</a>
-            <a href="contact.html" id="contact">Contact</a> 
-    </nav>
-    
-    <main>
-       <section class="categories">
-        <div class="categories-cards">
-          <div class="card1">
-            <h2>Classics</h2>
-            <p>Vepra qe i rezistojne kohes.</p>
-            <a href="books.html" id="explore">Explore books --></a>
-          </div>
+            <a href="contact.html" id="contact">Contact</a>
+        </nav>
+    </header>
 
-          <div class="card1">
-            <h2>Romance</h2>
-            <p>Tregime per dashurine dhe emocionet.</p>
-            <a href="books.html" id="explore">Explore books --></a>
-          </div>
+    <main class="reading-main">
 
-           <div class="card1">
-            <h2>Fantasy</h2>
-            <p>Bote magjike dhe aventura te reja.</p>
-            <a href="books.html" id="explore">Explore books --></a>
-          </div>
+        <h1>- My Reading List -</h1>
+        <p>Keep track of your reading journey.</p>
 
-           <div class="card1">
-            <h2>Ficrion</h2>
-            <p>Histori qe zgjojne imagjinaten.</p>
-            <a href="books.html" id="explore">Explore books --></a>
-          </div>
+        <section class="reading-section">
 
-        </div>          
-       </section>
+            <h2>Want to Read</h2>
 
-    </main>   
+            <div class="book-slider">
+
+                <div class="book-card">
+                    <img src="images/book1.jpg" alt="Book 1">
+                    <h3>The Great Gatsby</h3>
+                    <p>F. Scott Fitzgerald</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="images/book2.jpg" alt="Book 2">
+                    <h3>Pride and Prejudice</h3>
+                    <p>Jane Austen</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="images/book3.jpg" alt="Book 3">
+                    <h3>The midnight library</h3>
+                    <p>Matt Haige</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="reading-section">
+
+            <h2>Currently Reading</h2>
+
+            <div class="book-slider">
+
+                <div class="book-card">
+                    <img src="images/book4.jpg" alt="Book 4">
+                    <h3>Alice in Wonderland</h3>
+                    <p>Lewis Carroll</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="images/book5.jpg" alt="Book 5">
+                    <h3>Sherlock Holmes</h3>
+                    <p>Arthur Conan Doyle</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="images/book6.jpg" alt="Book 6">
+                    <h3>Little Woman</h3>
+                    <p>Louisa May Alcott</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="reading-section">
+
+            <h2>Read</h2>
+
+            <div class="book-slider">
+
+                <div class="book-card">
+                    <img src="images/book7.jpg" alt="Book 7">
+                    <h3>The Wonderful<br> Wizard of Oz</h3>
+                    <p>L. Frank Baum</p>
+                </div>
+
+                <div class="book-card">
+                    <img src="images/book8.jpg" alt="Book 8">
+                    <h3>Jane Eyre</h3>
+                    <p>Charlotte Bronte</p>
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="home-footer">
+        <p>&copy; 2026 PageTurn. All rights reserved.</p>
+    </footer>
+
 </body>
 </html>
