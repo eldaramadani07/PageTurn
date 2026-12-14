@@ -61,6 +61,7 @@
     border-radius: 7px;
     background-color: rgb(255, 253, 250);
     font-family: Arial, sans-serif;
+    resize: none;
 }
 
 .contact button {
