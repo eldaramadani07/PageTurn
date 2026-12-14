@@ -1,10 +1,7 @@
-document.addEventListener("DOMContentLoaded",
-function(ngjarja) {
+document.addEventListener("DOMContentLoaded", function(ngjarja) {
 
     const BtnSubmit = document.getElementById('register');
-
     const validate = (ngjarja) => {
-
         ngjarja.preventDefault();
 
         const emri = document.getElementById('firstName');
@@ -23,7 +20,7 @@ function(ngjarja) {
             return false;
         }
 
-        if (mbiemri.value.trim() === "") {
+    if (mbiemri.value.trim() === "") {
             alert("Ju lutem shkruani mbiemrin!");
             mbiemri.focus();
             return false;
@@ -41,7 +38,7 @@ function(ngjarja) {
             return false;
         }
 
-        if (fjalkalimi.value === "") {
+    if (fjalkalimi.value === "") {
             alert("Ju lutem shkruani fjalekalimin!");
             fjalkalimi.focus();
             return false;
@@ -53,7 +50,7 @@ function(ngjarja) {
             return false;
         }
 
-        if (konfirmimi.value === "") {
+    if (konfirmimi.value === "") {
             alert("Ju lutem perseritni fjalekalimin!");
             konfirmimi.focus();
             return false;
@@ -77,7 +74,7 @@ function(ngjarja) {
             return false;
         }
 
-        if (data.value === "") {
+    if (data.value === "") {
             alert("Ju lutem zgjedhni daten e lindjes!");
             data.focus();
             return false;
@@ -87,12 +84,9 @@ function(ngjarja) {
         return true;
     }
 
-
     const emailValid = (email) => {
         const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
         return emailRegex.test(email.toLowerCase());
     }
-
-    BtnSubmit.addEventListener('click', validate);
-
+     BtnSubmit.addEventListener('click', validate);
 });
