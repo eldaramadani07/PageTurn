@@ -109,3 +109,22 @@
     padding: 15px;
     color: rgb(65, 45, 32);
 }
+
+/*per tablet*/
+@media(max-width: 900px){
+    #nav{flex-wrap: wrap; gap: 14px;}
+    .book-slider{flex-wrap: wrap; gap: 20px;}
+    .book-card{flex: 1 1 40%;}
+    .reading-section{padding: 20px;}
+}
+
+/*per celular*/
+@media(max-width: 600){
+    #nav{flex-direction: column; align-items: flex-start; gap: 10px;}
+    .reading-main{padding: 20px;}
+    .reading-main h1{font-size: 24px;}
+    .book-slider{flex-direction: column; gap:20px;}
+    .book-card{width: 100%}
+    .book-card img{max-width: 100%;}
+    .reading-section{padding: 15px;}
+}

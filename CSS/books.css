@@ -123,5 +123,23 @@ button{
 
 button:hover{
     background-color:  rgb(183, 170, 157);
+}
 
+/*per TABLET*/
+@media(max-width:900px) {
+    #nav{flex-wrap: wrap; gap:14px;}
+    .book-container{flex-wrap: wrap; gap: 20px}
+    .book1{flex: 1 1 40%;}
+    .recommended-slider{flex-wrap: wrap;}
+    .slider-frame{width: 80%} 
+}
+
+/*per CELULAR*/
+@media(max-width: 600px){
+    #nav{flex-direction: column; align-items: flex-start; gap: 10px;}
+    .book-container{flex-direction: column;}
+    .book1{width: 100%;}
+    .recommended-slider{flex-direction: column; padding: 20px;}
+    .slider-frame{width: 100%;}
+    .collection h1{font-size: 24px;}
 }

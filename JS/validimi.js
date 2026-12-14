@@ -1,10 +1,7 @@
-
 document.addEventListener("DOMContentLoaded",
 function(ngjarja) {
 
     const BtnSubmit = document.getElementById('register');
-
-
 
     const validate = (ngjarja) => {
 
